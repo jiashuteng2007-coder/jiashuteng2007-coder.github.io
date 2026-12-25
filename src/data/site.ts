@@ -112,7 +112,7 @@ export const content: Record<Locale, SiteContent> = {
         },
         {
           title: "Stability of Trapped-Ion Systems",
-          status: "In progress",
+          status: "Manuscript in preparation",
           href: "/research/project-02/",
         },
       ],
@@ -215,7 +215,7 @@ export const content: Record<Locale, SiteContent> = {
         },
         {
           title: "离子阱系统稳定性",
-          status: "进行中",
+          status: "稿件撰写中",
           href: "/zh/research/project-02/",
         },
       ],

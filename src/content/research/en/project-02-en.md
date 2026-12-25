@@ -9,7 +9,7 @@ imageFit: contain
 imageWidth: 1870
 imageHeight: 285
 imageCaption: Simulated equilibrium configuration of a two-dimensional ion crystal. Colors indicate relative differences in thermal-motion amplitude.
-status: In progress
+status: Manuscript in preparation
 state: pending
 ---
 
@@ -17,6 +17,6 @@ This project studies the stability of ion crystals for trapped-ion quantum compu
 
 I built a simulation workflow incorporating Coulomb interactions, Doppler cooling, and Gaussian optical-tweezer potentials to study collision-induced orbital deviations and cooling recovery in 300-ion crystals. My work includes modeling, algorithm implementation, numerical validation, and analysis of recovery under different trapping and tweezer conditions.
 
-The project is ongoing; detailed methods and unpublished results are not publicly disclosed.
+The manuscript is in preparation. Detailed methods and unpublished results are not publicly disclosed.
 
 **Keywords:** Trapped-ion quantum computing · Ion-crystal stability · Optical tweezers · Micromotion
