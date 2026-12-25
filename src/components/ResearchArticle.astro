@@ -36,7 +36,7 @@ const MarkdownContent = (await render(entry)).Content;
           <p class="section-label">{entry.data.statusHref ? <a href={entry.data.statusHref}>{entry.data.status}</a> : entry.data.status}</p>
           {entry.data.period && <p class="research-article-period">{entry.data.period}</p>}
           <h1>{entry.data.title}</h1>
-          <p class="research-article-deck">{entry.data.excerpt}</p>
+          {entry.data.abstract ? <MarkdownContent /> : <p class="research-article-deck">{entry.data.excerpt}</p>}
         </header>
 
         <figure class:list={["research-article-hero", { "research-article-hero--contain": entry.data.imageFit === "contain" }]}>
@@ -45,7 +45,12 @@ const MarkdownContent = (await render(entry)).Content;
         </figure>
 
         <div class="article-body research-article-body">
-          <MarkdownContent />
+          {entry.data.abstract ? (
+            <>
+              <h2>{locale === "en" ? "Abstract" : "摘要"}</h2>
+              <p>{entry.data.abstract}</p>
+            </>
+          ) : <MarkdownContent />}
         </div>
       </article>
     </main>

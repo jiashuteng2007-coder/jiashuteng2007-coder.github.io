@@ -55,8 +55,8 @@ const publicSlug = (slug: string) => slug.replace(/-(en|zh)$/, "");
               <img
                 src={entry.data.image}
                 alt=""
-                width="640"
-                height="400"
+                width={entry.data.imageWidth ?? 640}
+                height={entry.data.imageHeight ?? 400}
                 loading={index === 0 ? "eager" : "lazy"}
               />
             </a>
@@ -71,8 +71,9 @@ const publicSlug = (slug: string) => slug.replace(/-(en|zh)$/, "");
                   <span class="research-index-arrow" aria-hidden="true">↗</span>
                 </a>
               </h2>
-              <p>{entry.data.excerpt}</p>
+              {!entry.data.abstract && <p>{entry.data.excerpt}</p>}
             </div>
+            {entry.data.abstract && <p class="research-abstract">{entry.data.abstract}</p>}
           </article>
         ))}
         <p class="research-filter-empty" hidden>

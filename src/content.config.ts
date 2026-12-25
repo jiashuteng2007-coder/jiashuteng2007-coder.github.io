@@ -25,6 +25,7 @@ const research = defineCollection({
     slug: z.string(),
     title: z.string(),
     period: z.string().optional(),
+    abstract: z.string().optional(),
     excerpt: z.string(),
     image: z.string(),
     imageAlt: z.string(),

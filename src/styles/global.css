@@ -729,6 +729,26 @@ html:lang(zh-CN) .research-index-intro h1 {
   animation-delay: calc(140ms + var(--entry-index) * 90ms);
 }
 
+.research-index-entry:has(.research-abstract) {
+  row-gap: 1.25rem;
+}
+
+.research-index-entry:has(.research-abstract) .research-index-image img {
+  height: auto;
+}
+
+.research-index-entry:has(.research-abstract) .research-index-image {
+  aspect-ratio: auto;
+}
+
+.research-abstract {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-body);
+  line-height: 1.75;
+}
+
 .research-index-entry[hidden] {
   display: none;
 }
