@@ -33,6 +33,7 @@ const research = defineCollection({
     imageHeight: z.number().int().positive().optional(),
     imageCaption: z.string().optional(),
     status: z.string(),
+    statusHref: z.url().optional(),
     state: z.enum(["completed", "pending"]),
   }),
 });

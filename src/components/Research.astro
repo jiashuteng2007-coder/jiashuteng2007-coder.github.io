@@ -19,7 +19,7 @@ const { research } = content;
         <p class="research-title">
           {project.href ? <a href={project.href}>{project.title}</a> : project.title}
         </p>
-        <p class="status">{project.status}</p>
+        <p class="status">{project.statusHref ? <a href={project.statusHref}>{project.status}</a> : project.status}</p>
       </article>
     ))}
   </div>

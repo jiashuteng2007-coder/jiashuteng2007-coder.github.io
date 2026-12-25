@@ -23,7 +23,7 @@ export interface SiteContent {
   };
   research: {
     label: string;
-    projects: Array<{ title: string; status: string; href?: string }>;
+    projects: Array<{ title: string; status: string; statusHref?: string; href?: string }>;
   };
   featured: {
     title: string;
@@ -106,7 +106,8 @@ export const content: Record<Locale, SiteContent> = {
       projects: [
         {
           title: "Optical detection of atomic cavity QED in a two-waveguide system",
-          status: "Manuscript in preparation · Not yet published",
+          status: "Preprint · arXiv:2612.41097",
+          statusHref: "https://arxiv.org/abs/2612.41097",
           href: "/research/project-01/",
         },
         {
@@ -208,7 +209,8 @@ export const content: Record<Locale, SiteContent> = {
       projects: [
         {
           title: "Optical detection of atomic cavity QED in a two-waveguide system",
-          status: "稿件整理中 · 尚未公开发表",
+          status: "预印本 · arXiv:2612.41097",
+          statusHref: "https://arxiv.org/abs/2612.41097",
           href: "/zh/research/project-01/",
         },
         {
